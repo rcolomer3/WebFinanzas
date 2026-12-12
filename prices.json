@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T01:28:54+01:00",
+  "updatedAt": "2026-12-13T00:04:24+01:00",
   "currency": "EUR",
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "price": 43797.0,
-      "priceDate": "2026-12-12",
+      "price": 44398.0,
+      "priceDate": "2026-12-13",
       "source": "CoinGecko"
     },
     "IE00BYX5NX33": {
       "name": "Fidelity MSCI World Index Fund EUR P Acc",
-      "price": 14.05,
-      "priceDate": "2026-12-10",
+      "price": 14.03,
+      "priceDate": "2026-12-11",
       "source": "FT Markets - NAV"
     },
     "IE0031786696": {
