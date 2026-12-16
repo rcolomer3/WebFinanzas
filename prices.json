@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-15T04:35:02+01:00",
+  "updatedAt": "2026-12-16T03:55:59+01:00",
   "currency": "EUR",
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "price": 42089.0,
-      "priceDate": "2026-12-15",
+      "price": 41751.0,
+      "priceDate": "2026-12-16",
       "source": "CoinGecko"
     },
     "IE00BYX5NX33": {
       "name": "Fidelity MSCI World Index Fund EUR P Acc",
-      "price": 14.03,
-      "priceDate": "2026-12-11",
+      "price": 13.96,
+      "priceDate": "2026-12-14",
       "source": "FT Markets - NAV"
     },
     "IE0031786696": {
       "name": "Vanguard Emerging Markets Stock Index Fund EUR Acc",
-      "price": 284.913,
-      "priceDate": "2026-12-14",
+      "price": 279.9752,
+      "priceDate": "2026-12-15",
       "source": "Vanguard - NAV"
     },
     "IE00B4ND3602": {
       "name": "iShares Physical Gold ETC",
-      "price": 66.15,
-      "priceDate": "2026-12-14",
+      "price": 66.66,
+      "priceDate": "2026-12-15",
       "source": "Goyax - Xetra"
     },
     "IE00BH65QP47": {
       "name": "Vanguard Global Short-Term Bond Index Fund EUR Hedged Acc",
-      "price": 105.7395,
-      "priceDate": "2026-12-14",
+      "price": 105.8033,
+      "priceDate": "2026-12-15",
       "source": "Vanguard - NAV"
     }
   }
