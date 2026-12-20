@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T14:13:54+01:00",
+  "updatedAt": "2026-12-20T14:16:55+01:00",
   "currency": "EUR",
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "price": 44310.0,
-      "priceDate": "2026-12-19",
+      "price": 44121.0,
+      "priceDate": "2026-12-20",
       "source": "CoinGecko"
     },
     "IE00BYX5NX33": {
