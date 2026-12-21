@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T14:16:55+01:00",
+  "updatedAt": "2026-12-21T17:51:01+01:00",
   "currency": "EUR",
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "price": 44121.0,
-      "priceDate": "2026-12-20",
+      "price": 42351.0,
+      "priceDate": "2026-12-21",
       "source": "CoinGecko"
     },
     "IE00BYX5NX33": {
@@ -22,8 +22,8 @@
     },
     "IE00B4ND3602": {
       "name": "iShares Physical Gold ETC",
-      "price": 66.21,
-      "priceDate": "2026-12-18",
+      "price": 65.68,
+      "priceDate": "2026-12-21",
       "source": "Goyax - Xetra"
     },
     "IE00BH65QP47": {
