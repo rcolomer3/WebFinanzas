@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T16:48:22+01:00",
+  "updatedAt": "2027-01-02T15:27:22+01:00",
   "currency": "EUR",
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "price": 46428.0,
-      "priceDate": "2027-01-01",
+      "price": 44322.0,
+      "priceDate": "2027-01-02",
       "source": "CoinGecko"
     },
     "IE00BYX5NX33": {
